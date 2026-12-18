@@ -12,11 +12,11 @@
 <style>
 :root{--cyan:#69f5f1;--mint:#79efce;--white:#efffff;--muted:#a9c5d2;--line:rgba(105,245,241,.25);--glass:rgba(3,20,38,.72);--max: 1160px;}
 *{box-sizing:border-box}
-html,body{width:100%;height:100%;margin:0;overflow:hidden}
+html,body{width:100%;margin:0;}
 body{font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--white);background:#031426}
 button,a{font:inherit}
 a{color:inherit;text-decoration:none}
-.page{position:relative;width:100%;height:100svh;min-height:540px;overflow:hidden;isolation:isolate;background:#031426}
+.page{position:relative;inset:90px 0px;width:100%;height:100%;min-height:640px;overflow:hidden;isolation:isolate;background:#031426}
 .bg{position:absolute;inset:0;z-index:-5;background:url("about_camp_bg.jpg") right center/cover no-repeat;transform:scale(1.015)}
 /* 左側保持閱讀對比，右側晶體主視覺完整露出 */
 .shade{position:absolute;inset:0;z-index:-4;background:
@@ -35,28 +35,28 @@ a{color:inherit;text-decoration:none}
     .brand-mark img { display:block; width:100%; height:100%; object-fit:contain; filter: drop-shadow(0 0 5px rgba(69,243,243,.35)); }
     .brand small { display:block; color:var(--muted); font: 500 10px "Barlow Condensed",sans-serif; letter-spacing:.2em; }
     .nav { display:flex; align-items:center; gap: clamp(14px,2.5vw,32px); }
-    .nav a { text-decoration:none; color:#c8e2e9; font-size:13px; transition:color .2s; }
+    .nav a { text-decoration:none; color:#c8e2e9; font-size:20px; transition:color .2s; }
     .nav a:hover { color:var(--cyan); }
     .nav .nav-cta { padding:9px 16px; border:1px solid rgba(69,243,243,.55); border-radius:3px; color:var(--cyan); }
     .menu-toggle { display:none; border:1px solid var(--line); background:transparent; color:var(--cyan); padding:7px 11px; border-radius:4px; font-size:20px; }.top-label{font:600 11px "Barlow Condensed",sans-serif;letter-spacing:.22em;color:#9bcbd2}
-.layout{position:absolute;inset:76px 5.2% 3.2%;display:flex;align-items:center}
+.layout{position:absolute;inset:90px 5.2% 3.2%;display:flex;align-items:center; gap: 24px;}
 .left{width:min(660px,54vw);display:flex;flex-direction:column;gap:clamp(12px,2vh,20px);position:relative;z-index:2}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--cyan);font:600 13px "Barlow Condensed",sans-serif;letter-spacing:.24em}
 .eyebrow:before{content:"";height:1px;width:31px;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
 h1{font-size:clamp(30px,3.4vw,49px);line-height:1.2;letter-spacing:.06em;margin:0;text-shadow:0 3px 24px rgba(0,0,0,.48)}
 h1 em{font-style:normal;color:#8ff9e5}
 .lead{font-size:clamp(12px,1vw,14px);line-height:1.9;color:#c1d6df;margin:0;max-width:550px}
-.primary-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:3px}
+.primary-grid{display:grid;grid-template-columns:1fr;gap:13px;margin-top:3px}
 .feature{position:relative;min-height:clamp(160px,23vh,220px);padding:clamp(17px,2vw,25px);border:1px solid rgba(105,245,241,.36);background:linear-gradient(135deg,rgba(5,39,61,.87),rgba(3,19,38,.83));backdrop-filter:blur(12px);box-shadow:0 12px 38px rgba(0,0,0,.2),inset 0 0 28px rgba(65,218,226,.045);overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;transition:border-color .25s,transform .25s,box-shadow .25s}
 .feature:before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(180deg,#a8ffff,#36c8d7,transparent);box-shadow:0 0 13px #42e4ed}
 .feature:after{content:"";position:absolute;width:130px;height:130px;border:1px solid rgba(105,245,241,.09);border-radius:50%;right:-55px;top:-58px;box-shadow:0 0 0 13px rgba(105,245,241,.025),0 0 0 28px rgba(105,245,241,.018)}
 .feature:hover{transform:translateY(-3px);border-color:rgba(125,255,250,.75);box-shadow:0 15px 42px rgba(0,205,220,.12)}
 .feature-kicker{font:600 11px "Barlow Condensed",sans-serif;letter-spacing:.2em;color:#77e9e9;position:relative;z-index:1}
 .feature h2{font-size:clamp(19px,2vw,25px);letter-spacing:.04em;margin:6px 0 5px;position:relative;z-index:1}
-.feature p{font-size:12px;line-height:1.75;color:#abc8d2;margin:0;position:relative;z-index:1}
-.action{align-self:flex-start;display:inline-flex;align-items:center;gap:13px;margin-top:15px;padding:9px 15px;background:linear-gradient(110deg,#67f0e7,#80e9c8);color:#032536;font-weight:800;font-size:12px;letter-spacing:.08em;box-shadow:0 0 20px rgba(73,238,221,.18);transition:.2s;position:relative;z-index:1}
+.feature p{font-size:15px;line-height:1.75;color:#abc8d2;margin:0;position:relative;z-index:1}
+.action{align-self:flex-start;display:inline-flex;align-items:center;gap:13px;margin-top:15px;padding:9px 15px;background:linear-gradient(110deg,#67f0e7,#80e9c8);color:#032536;font-weight:800;font-size:22px;letter-spacing:.08em;box-shadow:0 0 20px rgba(73,238,221,.18);transition:.2s;position:relative;z-index:1}
 .action:hover{box-shadow:0 0 28px rgba(73,238,221,.4);transform:translateY(-2px)}
-.arrow{font-size:17px;line-height:10px}
+.arrow{font-size:22px;line-height:10px}
 .news-card{cursor:pointer}
 .news-card .news-row{display:flex;align-items:center;gap:12px;border-top:1px solid rgba(150,231,237,.15);padding-top:12px;margin-top:11px;position:relative;z-index:1}
 .news-date{font:600 11px "Barlow Condensed",sans-serif;color:var(--cyan);letter-spacing:.08em;white-space:nowrap}
@@ -78,29 +78,82 @@ h1 em{font-style:normal;color:#8ff9e5}
 .close{position:absolute;right:13px;top:10px;border:0;background:none;color:#a8e8eb;font-size:24px;cursor:pointer}
 .modal-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
 .modal-links a{border:1px solid var(--line);padding:7px 11px;color:#a9f7f2;font-size:12px}
-@media(max-width:850px){.left{width:min(570px,65vw)}.layout{inset-left:4%;inset-right:4%}.bg{background-position:62% center}.shade{background:linear-gradient(90deg,rgba(2,13,30,.96),rgba(3,20,42,.84) 43%,rgba(3,23,43,.34) 78%,rgba(3,18,35,.12)),linear-gradient(0deg,rgba(2,12,27,.4),transparent 50%)}}
-@media(max-width:620px){
-    .topbar { height:66px; padding:0 20px; }
-      .brand { font-size:13px; }
-      .brand small { font-size:9px; }
-      .menu-toggle { display:block; }
-      .nav { display:none; position:absolute; top:65px; left:0; right:0; padding:18px 22px 22px; background:rgba(2,12,22,.97); border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; gap:14px; }
-      .nav.open { display:flex; }
-      .nav a { padding:5px 0; }
-      .nav .nav-cta { text-align:center; }
- .page{min-height:540px}.bg{background-position:64% center}.shade{background:linear-gradient(90deg,rgba(2,13,30,.92),rgba(3,20,42,.82) 55%,rgba(3,23,43,.52)),linear-gradient(0deg,rgba(2,12,27,.45),transparent)}
- .top-label{font-size:9px}
- .layout{inset:68px 19px 18px;align-items:center}.left{width:100%;gap:clamp(9px,1.7vh,15px)}
- .eyebrow{font-size:11px}h1{font-size:clamp(28px,8vw,40px)}.lead{font-size:11px;line-height:1.65;max-width:440px}
- .primary-grid{gap:9px}.feature{min-height:clamp(150px,24vh,185px);padding:13px 12px}.feature h2{font-size:17px}.feature p{font-size:10px;line-height:1.6}.feature-kicker{font-size:9px}.action{font-size:10px;padding:8px 10px;gap:7px;margin-top:9px}
- .news-card .news-row{gap:6px;padding-top:9px;margin-top:8px}.news-date{font-size:9px}.news-title{font-size:10px}.news-more{font-size:14px}
- .minor-nav{gap:2px 0}.minor-nav a,.minor-nav button{font-size:10px;padding:3px 9px}.footer-note{display:none}
+@media (max-width: 1148px) {
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  scrollbar-width: none; /* Firefox 隱藏捲動條 */
+  -ms-overflow-style: none; /* IE/舊版 Edge 隱藏捲動條 */
 }
-@media (prefers-reduced-motion:reduce) {
-      *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; }
-      .reveal { opacity:1; transform:none; }
-    }
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none; /* Chrome、Safari、新版 Edge 隱藏捲動條 */
+}
+  .topbar { height: 66px; padding: 0 20px; }
+  .brand { font-size: 16px; }
+  .brand small { font-size: 14px; }
+  .menu-toggle { display: block; }
+  .nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    padding: 18px 22px 22px;
+    background: rgba(2, 12, 22, .97);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .nav.open { display: flex; }
+  .nav a { padding: 5px 0; }
+  .nav .nav-cta { text-align: center; }
+  .page { height: auto; min-height: 100vh; overflow: visible;} /* 確保高度能隨內容延伸 */
+  .bg { background-position: 64% center; }
+  .shade {
+    background: linear-gradient(90deg, rgba(2, 13, 30, .92), rgba(3, 20, 42, .82) 55%, rgba(3, 23, 43, .52)),
+                linear-gradient(0deg, rgba(2, 12, 27, .45), transparent);
+  }
+  .top-label { font-size: 9px; }
 
+  .layout {
+    position: static;
+    flex-direction: column;
+    align-items: center;
+    padding: 90px 5.2% 32px;
+  }
+  .left { width: 100%; gap: clamp(9px, 1.7vh, 15px); }
+  .eyebrow { font-size: 11px; }
+  h1 { font-size: clamp(28px, 8vw, 40px); }
+  .lead { font-size: 11px; line-height: 1.65; max-width: 440px; }
+
+  .primary-grid { gap: 9px; }
+  .feature { min-height: clamp(150px, 24vh, 185px); padding: 13px 12px; }
+  .feature h2 { font-size: 17px; }
+  .feature p { font-size: 10px; line-height: 1.6; }
+  .feature-kicker { font-size: 15px; }
+  .action { font-size: 15px; padding: 8px 10px; gap: 7px; margin-top: 9px; }
+
+  .news-card .news-row { gap: 6px; padding-top: 9px; margin-top: 8px; }
+  .news-date { font-size: 9px; }
+  .news-title { font-size: 10px; }
+  .news-more { font-size: 14px; }
+
+  .minor-nav { gap: 2px 0; }
+  .minor-nav a, .minor-nav button { font-size: 10px; padding: 3px 9px; }
+  .footer-note { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
 </style>
 </head>
 <body>
@@ -125,9 +178,9 @@ h1 em{font-style:normal;color:#8ff9e5}
   </header>
 
   <main class="layout">
-    <section class="left" aria-label="鳳凰科技教師研習營首頁資訊">
+    <div class="left" aria-label="鳳凰科技教師研習營首頁資訊">
       <div class="eyebrow">2027 NCKU ELECTRICAL ENGINEERING</div>
-      <h1>點亮科技視野，<br><em>探索無限可能。</em></h1>
+      <h1>2027 成大電機<br><em>鳳凰科技教師研習營</em></h1>
       <p class="lead">走進電機科技的世界，從知識探索到實作體驗，與我們一起連結創意、科技與未來。</p>
 
       <div class="primary-grid">
@@ -140,23 +193,37 @@ h1 em{font-style:normal;color:#8ff9e5}
           <a class="action" href="signup.html" aria-label="查看報名資訊與最新公告">立即免費報名 <span class="arrow">↗</span></a>
         </article>
 
-	<article class="feature">
-          <div>
-            <div class="feature-kicker">LATEST NEWS · 最新公告</div>
-            <h2>最新資訊</h2>
-            <p>營隊消息、時程與活動公告，第一時間掌握。</p>
-          </div>
-          <a class="action" href="news.html" aria-label="查看報名資訊與最新公告">研習營最新消息 <span class="arrow">↗</span></a>
-        </article>
       </div>
 
-      <nav class="minor-nav" aria-label="更多資訊">
-	<a href="about_camp.html">關於營隊</a>
-	<a href="courseintroduce.html">活動介紹</a>
-        <a href="otherevent.html">其他營隊</a>
-	<a href="contactus.html">聯絡資訊</a>
-      </nav>
-    </section>
+     
+    </div>
+ 
+   <div class="left"; aria-label="鳳凰科技教師研習營最新資訊">  
+      
+      <h1><em>NEWS</em></h1>
+
+
+      <div class="primary-grid">
+        <article class="feature">
+          <div>
+            <h2>yyyy/mm/dd 第二則最新消息</h2>
+          </div>
+          <br></br>
+	  <div>
+            <h2>yyyy/mm/dd 第一則最新消息</h2>
+          </div>
+          <br></br>
+	  <div>
+            <p>更多消息將不定時更新在首頁!</p>
+          </div>
+          <a class="action" href="news.html" aria-label="查看報名資訊與最新公告">查看更多消息</a>
+	  
+        </article>
+
+      </div>
+
+     
+    </div>
     <div class="footer-note">NATIONAL CHENG KUNG UNIVERSITY · TAIWAN</div>
   </main>
 </div>
